@@ -1,0 +1,6 @@
+{
+  "name": "Stroke Recovery Companion",
+  "description": "Help stroke survivors and caregivers manage daily recovery tasks, medications, exercises, and AI guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
